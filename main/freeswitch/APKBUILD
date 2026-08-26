@@ -42,10 +42,8 @@ makedepends="
 	opus-dev
 	pcre2-dev
 	perl-dev
-	portaudio-dev
 	py3-setuptools
 	python3-dev
-	sngtc_client-dev
 	sofia-sip-dev
 	spandsp3-dev
 	speex-dev
@@ -64,7 +62,7 @@ pkgusers="$_freeswitch_user"
 pkggroups="$_freeswitch_group"
 subpackages="$pkgname-dbg
 	$pkgname-dev $pkgname-flite $pkgname-timezones::noarch
-	$pkgname-sample-config:conf:noarch $pkgname-sangoma
+	$pkgname-sample-config:conf:noarch
 	$pkgname-snmp $pkgname-pgsql $pkgname-mariadb $pkgname-python3
 	$pkgname-perl $pkgname-perlesl $pkgname-openrc"
 
@@ -173,11 +171,6 @@ flite() {
 #		mod_say_th mod_say_he
 }
 
-sangoma() {
-	pkgdesc="Freeswitch Sangoma Media Transcode Codec Module"
-	_mv_mod mod_sangoma_codec
-}
-
 timezones() {
 	pkgdesc="Freeswitch timezone configuration"
 	replaces="freeswitch-sample-config"
@@ -237,7 +230,7 @@ sha512sums="
 4739be0c1c6783ace2bd10f7573b1ca86be013d21a7f973b5fd348c98fb9ed1a548baacee6bb65b7501251106c8dbd7266997f8699d2d7070a2bd7efe145b866  python-3.10.patch
 c71076ebf0cb40f8dc9e3edf9795035a38a619d3e4f0ee143b6c1a86d6cdb3daa3832181af68c4bf48465206acc905432eb2d0211a42e0a25b8c84b886c40c0e  gcc14.patch
 ca102730ee6eb10b45a411b926c9aa8126544220e0ee0a1f644ce831e4d4b15fe8ab2ae00e4840605911865552ab5844cd4200127be45d57527c67e953a27edf  gcc15.patch
-b2e4e5982e600098e00d5dce801f6159dc3d0765e9de5acc05492b4c811f399b4302c4c6a91d9788d8464d46d9c7a64b70a345130b97aa5a73da41acc57f67de  modules.conf
+60b4ba63931a63e228d4bd00c9bc68536664a4666a89e1e9b768d416fd6a698f8bcba7e65b9cdfc0db9724f5699ba7179ec0d90c39f63e226991f2f8444912ca  modules.conf
 6acd45b36fc36abd68083431d88f9baff67dbe2491871617afea3b557508b3e8aac669fdb793c3232c66117529108abec5f4d1f3455d755ead84ebce1e7cb4d7  freeswitch.confd
 f74f3a9dd781e49f3590ed63c48515bc9a5871bba51773f38b1c697da7792f7a107b24f2cad85fbe17457d8240d7489ad173658a658c56addc738211b092003b  freeswitch.initd
 "
