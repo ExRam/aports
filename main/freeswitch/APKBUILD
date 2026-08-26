@@ -93,7 +93,6 @@ builddir="$srcdir/$pkgname-$pkgver.-release"
 prepare() {
 	default_prepare
 	NOCONFIGURE=1 autoreconf -vif
-	update_config_sub
 }
 
 build() {
