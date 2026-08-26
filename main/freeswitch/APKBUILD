@@ -40,7 +40,7 @@ makedepends="
 	net-snmp-dev
 	openssl-dev>3
 	opus-dev
-	pcre-dev
+	pcre2-dev
 	perl-dev
 	portaudio-dev
 	py3-setuptools
