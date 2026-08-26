@@ -3,8 +3,8 @@
 # Contributor: Francesco Colista <fcolista@alpinelinux.org>
 # Maintainer: Natanael Copa <ncopa@alpinelinux.org>
 pkgname=freeswitch
-pkgver=1.10.12
-pkgrel=5
+pkgver=1.11.0
+pkgrel=0
 pkgdesc="A communications platform written in C from the ground up"
 url="https://www.freeswitch.org/"
 arch="all"
@@ -230,7 +230,7 @@ conf() {
 }
 
 sha512sums="
-5f9812b5ffa9964bc17fc4b35e2ffd55b1f11a0f24b4e4b8a1b0abb7e6eb0738dbeb7090ee183ffb8daf2e7871fb31e47f27bb054cd9e0270588fc34b8766066  freeswitch-1.10.12.-release.tar.xz
+275f0918212e560c0bbce8391f5c3d3a7fc4f361178643df2e0e0b342cfd85e4da8223d7a7a0a88ba5e326533bd4194d14191d2c9524326200bb5b682dd8979c  freeswitch-1.11.0.-release.tar.xz
 4ceb48f64d2bc26a02cc0846276506241bfd30c156422b0a1d608fd172c099feb5c121a763652e9a45046dcdd0ba0eb71eab240e0c6ce2ad63ff781719e135a4  getlib.patch
 98a53f289c3647cafd05b6f847da0504a838a6e06545c133c10fb058c2d941e6bccf2820f44649fc25f94a4a5b7c1280eaee91098e8110f96ed3342c1cb4346c  libvpx-fix-arm-float-abi.patch
 16e9208fca7f0a1985dd01ec38ddabb6a79da83ad6ab004bb66de528ac45f02fadaddc50a9f228e1aa38fae213fa5af0ca858b7af629b67a7d654339f813a68c  disable-Werror.patch
